@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ziki's Music Hub — Home</title>
+  <meta name="description" content="Ziki's Music Hub — lessons, events and student gallery." />
+  <style>
+    :root{
+      --accent:#6C63FF;
+      --muted:#6b7280;
+      --bg:#0f1724;
+      --card:#0b1220;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,#071021 0%, #0f1724 100%);
+      color:#e6eef8;
+      -webkit-font-smoothing:antialiased;
+      line-height:1.45;
+    }
+    .container{max-width:1100px;margin:0 auto;padding:24px;}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px;}
+    .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit}
+    .logo{
+      width:48px;height:48px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#4ecdc4);
+      display:flex;align-items:center;justify-content:center;font-weight:700;color:#061021;
+      box-shadow:0 4px 18px rgba(108,99,255,0.18);
+    }
+    nav{display:flex;gap:14px;align-items:center}
+    nav a{color:var(--muted);text-decoration:none;padding:8px;border-radius:8px}
+    nav a.active, nav a:hover{color:#fff;background:rgba(255,255,255,0.03)}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;margin-top:36px}
+    .card{
+      background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      border:1px solid rgba(255,255,255,0.03);
+      padding:22px;border-radius:12px;box-shadow:0 6px 30px rgba(2,6,23,0.6)
+    }
+    h1{margin:0;font-size:28px}
+    p.lead{color:var(--muted);margin-top:10px}
+    .cta{margin-top:18px;display:flex;gap:10px}
+    .btn{padding:10px 16px;border-radius:10px;text-decoration:none;font-weight:600;border:0;cursor:pointer}
+    .btn-primary{background:var(--accent);color:white;box-shadow:0 8px 24px rgba(108,99,255,0.18)}
+    .btn-outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:#cfe3ff}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:18px}
+    .feature{padding:14px;border-radius:10px;background:rgba(255,255,255,0.01);border:1px solid rgba(255,255,255,0.02)}
+    .right-hero img{width:100%;border-radius:10px;display:block}
+    .section{margin-top:36px}
+    footer{margin-top:48px;padding:18px 0;color:var(--muted);font-size:14px;border-top:1px solid rgba(255,255,255,0.02)}
+    /* responsive */
+    @media (max-width:900px){
+      .hero{grid-template-columns:1fr; padding-bottom:8px}
+      .features{grid-template-columns:repeat(2,1fr)}
+      nav{display:none}
+      .mobile-menu-button{display:inline-block}
+    }
+    @media (max-width:520px){
+      .features{grid-template-columns:1fr}
+    }
+    /* mobile menu */
+    .mobile-menu-button{display:none;background:transparent;border:1px solid rgba(255,255,255,0.04);color:var(--muted);padding:8px;border-radius:8px}
+    .mobile-nav{display:none;margin-top:12px;gap:8px;flex-direction:column}
+    .mobile-nav a{color:var(--muted);padding:10px;border-radius:8px;background:rgba(255,255,255,0.01)}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="index.html">
+        <div class="logo">ZM</div>
+        <div>
+          <div style="font-weight:700">Ziki's Music Hub</div>
+          <div style="font-size:12px;color:var(--muted)">Learn • Perform • Share</div>
+        </div>
+      </a>
+
+      <nav>
+        <a class="active" href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="#" title="Gallery (coming soon)">Gallery</a>
+        <a href="#" title="Contact">Contact</a>
+      </nav>
+
+      <div style="display:flex;gap:10px;align-items:center">
+        <button class="mobile-menu-button" id="menuBtn">Menu</button>
+        <a href="#" class="btn btn-primary">Sign up</a>
+      </div>
+    </header>
+
+    <div class="mobile-nav" id="mobileNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="#">Gallery</a>
+      <a href="#">Contact</a>
+    </div>
+
+    <main>
+      <section class="hero">
+        <div class="card">
+          <h1>Welcome to Ziki's Music Hub 🎶</h1>
+          <p class="lead">Your friendly place to learn instruments, practice, and join performances — for every level from beginner to advanced.</p>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="#">Get Started</a>
+            <a class="btn btn-outline" href="about.html">Learn more</a>
+          </div>
+
+          <div class="features section" aria-hidden="false">
+            <div class="feature">
+              <strong>Lessons</strong>
+              <div style="color:var(--muted);margin-top:6px">Private and group lessons for piano, guitar, and voice.</div>
+            </div>
+            <div class="feature">
+              <strong>Events</strong>
+              <div style="color:var(--muted);margin-top:6px">Student recitals and community showcases throughout the year.</div>
+            </div>
+            <div class="feature">
+              <strong>Community</strong>
+              <div style="color:var(--muted);margin-top:6px">Connect with other learners and share your progress.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="right-hero">
+          <!-- Replace src with your image in assets/ or images/ folder -->
+          <img src="https://images.unsplash.com/photo-1511376777868-611b54f68947?auto=format&fit=crop&w=900&q=60" alt="Music practice" />
+        </div>
+      </section>
+
+      <section class="section card">
+        <h2 style="margin-top:0">Latest from the Hub</h2>
+        <p style="color:var(--muted)">Short announcements, upcoming classes, and featured student performances.</p>
+
+        <ul style="margin-top:12px;color:var(--muted);line-height:1.7">
+          <li><strong>Sep 30:</strong> Student recital — sign up to perform.</li>
+          <li><strong>Oct 10:</strong> New beginner guitar course opens.</li>
+        </ul>
+      </section>
+
+      <section class="section">
+        <div class="card">
+          <h3 style="margin-top:0">Join the Hub</h3>
+          <p style="color:var(--muted)">Ready to start? Sign up for a free trial lesson and explore our resources.</p>
+          <form style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px">
+            <input type="text" placeholder="Your name" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;flex:1" />
+            <input type="email" placeholder="Email" style="padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:inherit;width:260px" />
+            <button class="btn btn-primary" style="padding:10px 12px">Request trial</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap">
+        <div>© <strong>Ziki's Music Hub</strong> — All rights reserved</div>
+        <div style="color:var(--muted)">Made with ❤️ by Ziki</div>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileNav = document.getElementById('mobileNav');
+    menuBtn && menuBtn.addEventListener('click', ()=> {
+      if (mobileNav.style.display === 'flex') mobileNav.style.display = 'none';
+      else mobileNav.style.display = 'flex';
+    });
+  </script>
+</body>
+</html>
